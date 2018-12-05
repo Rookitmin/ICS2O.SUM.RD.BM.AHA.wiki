@@ -1,5 +1,6 @@
 Welcome to the ICS2O.SUM.RD.BM.AHA wiki! 
 (Also known as Minirals one real job.)
+
 Play the game here:https://rookitmin.github.io/ICS2O.SUM.RD.BM.AHA/
 
 We hope that these pages will be informative, and answer any questions you may have. 
