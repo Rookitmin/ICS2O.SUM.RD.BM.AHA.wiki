@@ -1,1 +1,1 @@
-Written by Minirals, High Lord of the Wiki.
+Written by Minirals, High ZSU of the Wiki.
